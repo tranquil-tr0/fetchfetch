@@ -2,7 +2,7 @@ import asyncio
 import nodriver as uc
 from nodriver.cdp import network
 
-from common import (
+from fetch import (
     COOKIES_FILE,
     START_URL,
     WAIT_MS,

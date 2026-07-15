@@ -1,6 +1,6 @@
 from camoufox.sync_api import Camoufox
 
-from common import COOKIES_FILE, START_URL, WAIT_MS, load_raw_cookies, output_markdown
+from fetch import COOKIES_FILE, START_URL, WAIT_MS, load_raw_cookies, output_markdown
 
 
 cookies = load_raw_cookies(COOKIES_FILE)

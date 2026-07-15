@@ -1,7 +1,6 @@
-import io
 import json
 
-from markitdown import MarkItDown
+from markdownify import markdownify
 
 COOKIES_FILE = "www.ebay.com.cookies.json"
 START_URL = "https://www.google.com/"
@@ -16,12 +15,6 @@ def load_raw_cookies(path: str) -> list[dict]:
         return json.load(f)
 
 
-def output_markdown(html: str, url: str) -> None:
+def output_markdown(html: str, _url: str) -> None:
     """Convert rendered HTML to Markdown and print it to stdout."""
-    md = MarkItDown()
-    result = md.convert_stream(
-        io.BytesIO(html.encode("utf-8")),
-        file_extension=".html",
-        url=url,
-    )
-    print(result.markdown)
+    print(markdownify(html))
