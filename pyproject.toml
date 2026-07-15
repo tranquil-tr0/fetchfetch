@@ -1,5 +1,5 @@
 [project]
-name = "webfetch"
+name = "fetchfetch"
 version = "0.1.0"
 description = "Fetch a web page with a headless browser and output Markdown (using nodriver)."
 requires-python = ">=3.11,<3.14"
