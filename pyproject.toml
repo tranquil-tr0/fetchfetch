@@ -1,0 +1,17 @@
+[project]
+name = "webfetch"
+version = "0.1.0"
+description = "Fetch a web page with a headless browser and output Markdown (using nodriver)."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "nodriver>=0.50",
+    "markdownify>=1.0",
+    "readability-lxml>=0.8",
+    "beautifulsoup4>=4.12",
+    "markitdown>=0.1.6",
+    "camoufox>=0.4.11",
+    "playwright<=1.50.0",
+]
+
+[tool.uv]
+managed = true
